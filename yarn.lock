@@ -4986,7 +4986,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vue/compiler-dom@npm:3.5.46":
+"@vue/compiler-dom@npm:3.5.46, @vue/compiler-dom@npm:^3.5.46":
   version: 3.5.46
   resolution: "@vue/compiler-dom@npm:3.5.46"
   dependencies:
@@ -9543,7 +9543,7 @@ __metadata:
     "@vee-validate/yup": "npm:^4.15.1"
     "@vitest/coverage-v8": "npm:^5.1.0"
     "@vitest/ui": "npm:^5.1.0"
-    "@vue/compiler-dom": "npm:^3.5.45"
+    "@vue/compiler-dom": "npm:^3.5.46"
     "@vue/devtools-api": "npm:^8.2.1"
     "@vue/test-utils": "npm:^2.6.0"
     better-auth: "npm:~1.7.28"
