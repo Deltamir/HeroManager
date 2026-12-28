@@ -284,13 +284,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/helper-string-parser@npm:^8.0.8":
-  version: 8.0.8
-  resolution: "@babel/helper-string-parser@npm:8.0.8"
-  checksum: 10c0/f873560d947c4f4d539cbd31b00cf40f97a18bdeb4d0ae403fabe8f42a1aaba023712b11efa34fe89a6eb9cde9bd8bc2524bb5796f2b62f5be427728fb3597ab
-  languageName: node
-  linkType: hard
-
 "@babel/helper-validator-identifier@npm:^7.28.5":
   version: 7.28.5
   resolution: "@babel/helper-validator-identifier@npm:7.28.5"
@@ -329,7 +322,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/parser@npm:^7.28.4, @babel/parser@npm:^7.28.5, @babel/parser@npm:^7.28.6, @babel/parser@npm:^7.29.0":
+"@babel/parser@npm:^7.28.4, @babel/parser@npm:^7.28.6, @babel/parser@npm:^7.29.0":
   version: 7.29.3
   resolution: "@babel/parser@npm:7.29.3"
   dependencies:
@@ -370,17 +363,6 @@ __metadata:
   bin:
     parser: ./bin/babel-parser.js
   checksum: 10c0/171b16eb4527cdbbb72cb98710f91acb22356e2c40196ba3b7a1b84efa8c55d0b0992f399c8c675c3e17f67fd133676c5c4118e5f20db243f427c8b29b0c3f40
-  languageName: node
-  linkType: hard
-
-"@babel/parser@npm:^8.0.0":
-  version: 8.0.8
-  resolution: "@babel/parser@npm:8.0.8"
-  dependencies:
-    "@babel/types": "npm:^8.0.8"
-  bin:
-    parser: ./bin/babel-parser.js
-  checksum: 10c0/972849212509027148d48d95f2b268abd3d6f72a804ace28fbe09221c1a97686251ba11c19808100169be1e37ba9880f12db980c243f6084eac53b41c44d7a52
   languageName: node
   linkType: hard
 
@@ -513,16 +495,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/types@npm:^8.0.0, @babel/types@npm:^8.0.8":
-  version: 8.0.8
-  resolution: "@babel/types@npm:8.0.8"
-  dependencies:
-    "@babel/helper-string-parser": "npm:^8.0.8"
-    "@babel/helper-validator-identifier": "npm:^8.0.6"
-  checksum: 10c0/972b46bdbd00f1638689adedd35d63e113f5789a71973f13266856d019d0d8c04921716c4ebad8395418343d54790448c4091e02f109e0c08826ed747bd53f5f
-  languageName: node
-  linkType: hard
-
 "@bcoe/v8-coverage@npm:^1.0.2":
   version: 1.0.2
   resolution: "@bcoe/v8-coverage@npm:1.0.2"
@@ -530,9 +502,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@better-auth/core@npm:1.7.30":
-  version: 1.7.30
-  resolution: "@better-auth/core@npm:1.7.30"
+"@better-auth/core@npm:1.7.32":
+  version: 1.7.32
+  resolution: "@better-auth/core@npm:1.7.32"
   dependencies:
     "@standard-schema/spec": "npm:^1.1.0"
     zod: "npm:^4.6.6"
@@ -547,67 +519,67 @@ __metadata:
   peerDependenciesMeta:
     "@opentelemetry/api":
       optional: true
-  checksum: 10c0/7373c5542e5343613358f79e9ecc510175c0c7c4a1d360ca80b3b2e8c8ff812703ff8d7e74c8cda0050c7e1809ef40d09031590cbc0a572c1e030105aa4f581d
+  checksum: 10c0/e2d043b45dc8cf2204d35bbd2cb512c447ce8cee8c4494d9e05b41cde1be150902b8f4121546047c8f325ae7589a976a6f757986c3e9531b447965b5c7a8abdd
   languageName: node
   linkType: hard
 
-"@better-auth/drizzle-adapter@npm:1.7.30":
-  version: 1.7.30
-  resolution: "@better-auth/drizzle-adapter@npm:1.7.30"
+"@better-auth/drizzle-adapter@npm:1.7.32":
+  version: 1.7.32
+  resolution: "@better-auth/drizzle-adapter@npm:1.7.32"
   peerDependencies:
-    "@better-auth/core": ^1.7.30
+    "@better-auth/core": ^1.7.32
     "@better-auth/utils": ^0.4.2 || ^0.5.0
     drizzle-orm: ^0.45.2 || >=1.0.0-rc.1 <2.0.0
   peerDependenciesMeta:
     drizzle-orm:
       optional: true
-  checksum: 10c0/6dadcb225cccccf3c0fb35c3433d06c3b74dc4f88241804ea0b887189d0a03eabd0afcf60662a583d0fb8bc77c16d4340314ec8742fe2a9d9b636b72ba8550b4
+  checksum: 10c0/dbf81f688bbb058b020be7578a2608abfeac7466bc3a40f88ca73eea60c3d0b0b6a1ee965a227901084e84cbcd183f249afe8c8b0bddcf7c579f32a8f8020d72
   languageName: node
   linkType: hard
 
-"@better-auth/kysely-adapter@npm:1.7.30":
-  version: 1.7.30
-  resolution: "@better-auth/kysely-adapter@npm:1.7.30"
+"@better-auth/kysely-adapter@npm:1.7.32":
+  version: 1.7.32
+  resolution: "@better-auth/kysely-adapter@npm:1.7.32"
   peerDependencies:
-    "@better-auth/core": ^1.7.30
+    "@better-auth/core": ^1.7.32
     "@better-auth/utils": ^0.4.2 || ^0.5.0
     kysely: ^0.28.17 || ^0.29.0
   peerDependenciesMeta:
     kysely:
       optional: true
-  checksum: 10c0/5485cf703e14756cd13e9e11ebe723a467cc5edd3644609412f1fcbd0986ac03a2e972c6c0449f5e5cc8ad8e19e31c5c49632cc8600ea4e86122a6705c26e8b5
+  checksum: 10c0/770918dc0dcdcc2b692ca244e497edb1ccfbf4e1f8a558b434ed60b2181cf72e6d542aba4822599850fa2c19983890352837ad1d870849dd29774a0c4f3abf5c
   languageName: node
   linkType: hard
 
-"@better-auth/memory-adapter@npm:1.7.30":
-  version: 1.7.30
-  resolution: "@better-auth/memory-adapter@npm:1.7.30"
+"@better-auth/memory-adapter@npm:1.7.32":
+  version: 1.7.32
+  resolution: "@better-auth/memory-adapter@npm:1.7.32"
   peerDependencies:
-    "@better-auth/core": ^1.7.30
+    "@better-auth/core": ^1.7.32
     "@better-auth/utils": ^0.4.2 || ^0.5.0
-  checksum: 10c0/b2796a4139774e0f692237cb4415a13ebec5f730aa9891c1bafd11be3ce05af0a47c772882710ff1e83dae9f83c15afaeeaf35773fac4db2f58e6909d11f472c
+  checksum: 10c0/fe26bd3b2a25b95723ccab939689192bf26011db2d040c430b7b5229f09d0ba2baa4ef4645f890fc72df6e9940f4d5e2385bd775e9c0c8ccfc2e78cc7920a2d2
   languageName: node
   linkType: hard
 
-"@better-auth/mongo-adapter@npm:1.7.30":
-  version: 1.7.30
-  resolution: "@better-auth/mongo-adapter@npm:1.7.30"
+"@better-auth/mongo-adapter@npm:1.7.32":
+  version: 1.7.32
+  resolution: "@better-auth/mongo-adapter@npm:1.7.32"
   peerDependencies:
-    "@better-auth/core": ^1.7.30
+    "@better-auth/core": ^1.7.32
     "@better-auth/utils": ^0.4.2 || ^0.5.0
     mongodb: ^6.0.0 || ^7.0.0
   peerDependenciesMeta:
     mongodb:
       optional: true
-  checksum: 10c0/06826f2a25f7e69805e2a863491a081cfd4abbdecf1c8e50d09910b072c4566799e2a20dabc4f52aaf9fc5060dbfd650c7f49901464897cd3abd2fa905c09e8e
+  checksum: 10c0/dd4c8abb52001fc9214c8c07d8ba246c09093e1c23d181fbc40d64eb3c73ec4910256c2cf7ef644bcd156a3f2af4d3d6fb5b15c8899f14c33e3c62e009c24133
   languageName: node
   linkType: hard
 
-"@better-auth/prisma-adapter@npm:1.7.30":
-  version: 1.7.30
-  resolution: "@better-auth/prisma-adapter@npm:1.7.30"
+"@better-auth/prisma-adapter@npm:1.7.32":
+  version: 1.7.32
+  resolution: "@better-auth/prisma-adapter@npm:1.7.32"
   peerDependencies:
-    "@better-auth/core": ^1.7.30
+    "@better-auth/core": ^1.7.32
     "@better-auth/utils": ^0.4.2 || ^0.5.0
     "@prisma/client": ^5.0.0 || ^6.0.0 || ^7.0.0
     prisma: ^5.0.0 || ^6.0.0 || ^7.0.0
@@ -616,27 +588,27 @@ __metadata:
       optional: true
     prisma:
       optional: true
-  checksum: 10c0/e56addbf08347bfdfc91565827b3afd7cd75b6662f7198e2dade23babbb8a9ba77672cffd6d11523f60e7763225fcdbdade9605970e0610cb9fcb39ff37ee235
+  checksum: 10c0/34b0394ad7e98ff0956951d409b95fc255253ba78356d19f3ebae6ffde2d692c172f419a5c95e09a7f1e1df967f526d4bb15c71697d3404f7cc3eb796b74d17c
   languageName: node
   linkType: hard
 
-"@better-auth/telemetry@npm:1.7.30":
-  version: 1.7.30
-  resolution: "@better-auth/telemetry@npm:1.7.30"
+"@better-auth/telemetry@npm:1.7.32":
+  version: 1.7.32
+  resolution: "@better-auth/telemetry@npm:1.7.32"
   peerDependencies:
-    "@better-auth/core": ^1.7.30
+    "@better-auth/core": ^1.7.32
     "@better-auth/utils": ^0.4.2 || ^0.5.0
     "@better-fetch/fetch": 1.3.3
-  checksum: 10c0/35639b4156f195c4a58241996b789a0bba6c8e29db45a1d03a2cea315ac2157810762e526db235d381c467b53061e19fc4c367ca7a0e99d8dec5278ba30addbe
+  checksum: 10c0/2b95b198621520d037e94468e08dc715331e6f7dbb6265163aae1af694aa79455a69f60d3f3d70b0c3b799dd4eb392b62ffd600bdf2c0626d1c9450cbd2359fe
   languageName: node
   linkType: hard
 
-"@better-auth/utils@npm:0.5.2, @better-auth/utils@npm:^0.5.0":
-  version: 0.5.2
-  resolution: "@better-auth/utils@npm:0.5.2"
+"@better-auth/utils@npm:0.5.3, @better-auth/utils@npm:^0.5.0":
+  version: 0.5.3
+  resolution: "@better-auth/utils@npm:0.5.3"
   dependencies:
     "@noble/hashes": "npm:^2.0.1"
-  checksum: 10c0/c5ccf773f0769d4dd95ebc76909d78700c2003982cacbefd37e440781057a2b7d19ddd28d0011ae5164995608e33655bf7e594d847935e9c4762df9b12e98891
+  checksum: 10c0/41aba2bc5f291f1269d74c3f515af22035ae592cde586886d29e5d4293d267c84c7b98014e520c2921a489730f4dca920f229b08a2ae670657dbcbe4d66908a0
   languageName: node
   linkType: hard
 
@@ -4733,24 +4705,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vue-macros/common@npm:^3.1.4":
-  version: 3.1.4
-  resolution: "@vue-macros/common@npm:3.1.4"
-  dependencies:
-    "@vue/compiler-sfc": "npm:^3.5.22"
-    ast-kit: "npm:^2.1.2"
-    local-pkg: "npm:^1.1.2"
-    magic-string-ast: "npm:^1.0.2"
-    unplugin-utils: "npm:^0.3.0"
-  peerDependencies:
-    vue: ^2.7.0 || ^3.2.25
-  peerDependenciesMeta:
-    vue:
-      optional: true
-  checksum: 10c0/e3b1fe994d51cb88d7c3075b17e4413f898fd78268479ff9cda580acd7db83d923389f6fae3765866aedf9bae6968ef4a9d39614701e9dbcd9545913645cd196
-  languageName: node
-  linkType: hard
-
 "@vue/babel-helper-vue-transform-on@npm:2.0.1":
   version: 2.0.1
   resolution: "@vue/babel-helper-vue-transform-on@npm:2.0.1"
@@ -5177,27 +5131,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ast-kit@npm:^2.1.2":
-  version: 2.2.0
-  resolution: "ast-kit@npm:2.2.0"
-  dependencies:
-    "@babel/parser": "npm:^7.28.5"
-    pathe: "npm:^2.0.3"
-  checksum: 10c0/d885f3a4e9837e730451a667d26936eef34773d6e5ecacd771a3e9d1f82fdc45d38958ab35e18880e0cf667896604a599497c5186f2578cf73c0d802ed7fc697
-  languageName: node
-  linkType: hard
-
-"ast-kit@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "ast-kit@npm:3.0.0"
-  dependencies:
-    "@babel/parser": "npm:^8.0.0"
-    estree-walker: "npm:^3.0.3"
-    pathe: "npm:^2.0.3"
-  checksum: 10c0/598b286961dbf62a0b61025e4574b0c1a7547f39f94681cb38eb7250ad70bec9d4f82ea05a59d1f12f913aacee48261cb1af950bc62f5dc0ba79b60be28c765a
-  languageName: node
-  linkType: hard
-
 "ast-v8-to-istanbul@npm:^1.0.7":
   version: 1.0.7
   resolution: "ast-v8-to-istanbul@npm:1.0.7"
@@ -5206,17 +5139,6 @@ __metadata:
     estree-walker: "npm:^3.0.3"
     js-tokens: "npm:^10.0.0"
   checksum: 10c0/c6bbfbf8b8adc8d793f8d10fbf9bcb25b0c65f2faa73ec1e41d2937a9c18327167b9395134943a4814dd3d095d2453b2f0f71a5d33aecd808ac4725c23e69918
-  languageName: node
-  linkType: hard
-
-"ast-walker-scope@npm:^0.10.0":
-  version: 0.10.0
-  resolution: "ast-walker-scope@npm:0.10.0"
-  dependencies:
-    "@babel/parser": "npm:^8.0.0"
-    "@babel/types": "npm:^8.0.0"
-    ast-kit: "npm:^3.0.0"
-  checksum: 10c0/192c277317d4dd17d4c2dc62ddfb6e7e2966233c4a67eb4041ea43499b84be977e7d25f184de8efe8b3f5dfa505e0a7ba6b775329ee76dde0ab8b0a582da7b30
   languageName: node
   linkType: hard
 
@@ -5387,18 +5309,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"better-auth@npm:~1.7.30":
-  version: 1.7.30
-  resolution: "better-auth@npm:1.7.30"
+"better-auth@npm:~1.7.32":
+  version: 1.7.32
+  resolution: "better-auth@npm:1.7.32"
   dependencies:
-    "@better-auth/core": "npm:1.7.30"
-    "@better-auth/drizzle-adapter": "npm:1.7.30"
-    "@better-auth/kysely-adapter": "npm:1.7.30"
-    "@better-auth/memory-adapter": "npm:1.7.30"
-    "@better-auth/mongo-adapter": "npm:1.7.30"
-    "@better-auth/prisma-adapter": "npm:1.7.30"
-    "@better-auth/telemetry": "npm:1.7.30"
-    "@better-auth/utils": "npm:0.5.2"
+    "@better-auth/core": "npm:1.7.32"
+    "@better-auth/drizzle-adapter": "npm:1.7.32"
+    "@better-auth/kysely-adapter": "npm:1.7.32"
+    "@better-auth/memory-adapter": "npm:1.7.32"
+    "@better-auth/mongo-adapter": "npm:1.7.32"
+    "@better-auth/prisma-adapter": "npm:1.7.32"
+    "@better-auth/telemetry": "npm:1.7.32"
+    "@better-auth/utils": "npm:0.5.3"
     "@better-fetch/fetch": "npm:1.3.3"
     "@noble/ciphers": "npm:^2.2.0"
     "@noble/hashes": "npm:^2.2.0"
@@ -5414,6 +5336,7 @@ __metadata:
     "@sveltejs/kit": ^2.0.0 || ^3.0.0
     "@tanstack/react-start": ^1.0.0
     "@tanstack/solid-start": ^1.0.0
+    "@types/react": ^18.0.0 || ^19.0.0
     drizzle-kit: ">=0.31.4 || >=1.0.0-beta.1"
     drizzle-orm: ^0.45.2 || >=1.0.0-rc.1 <2.0.0
     mongodb: ^6.0.0 || ^7.0.0
@@ -5437,6 +5360,8 @@ __metadata:
     "@tanstack/react-start":
       optional: true
     "@tanstack/solid-start":
+      optional: true
+    "@types/react":
       optional: true
     drizzle-kit:
       optional: true
@@ -5464,7 +5389,7 @@ __metadata:
       optional: true
     vue:
       optional: true
-  checksum: 10c0/a7217d20d8321aaa0d5dbb93aeda31b9c4c6aa1ac318bf50c2354e10c9dd7c3d22c2f87f865df0cd99d14a8e5c4b45dab59eb66f8b7b958b91adf03b2a938f38
+  checksum: 10c0/ea9ccc3c48adafca75052f7fcdab4f202ddb2eaa5c2e7eab6425d8f74cd320921863def0d34fc90d709c1ec93d073fdcda296268f42cc66b3fc0adece76b036e
   languageName: node
   linkType: hard
 
@@ -8647,17 +8572,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"local-pkg@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "local-pkg@npm:2.0.0"
-  dependencies:
-    mlly: "npm:^1.8.2"
-    pkg-types: "npm:^2.3.1"
-    quansync: "npm:^1.0.0"
-  checksum: 10c0/ee024805c5e3d5559c96a717e29eb5d0890de2612b53a1c8bf6fd73dca5d5221bcc1bfef47155fec0dec8fdf89f7dbc70028f95ee695e27db975cd51f133fc1e
-  languageName: node
-  linkType: hard
-
 "locate-path@npm:^6.0.0":
   version: 6.0.0
   resolution: "locate-path@npm:6.0.0"
@@ -8727,16 +8641,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"magic-string-ast@npm:^1.0.2":
-  version: 1.0.3
-  resolution: "magic-string-ast@npm:1.0.3"
-  dependencies:
-    magic-string: "npm:^0.30.19"
-  checksum: 10c0/77c05960ef6f7261274e847008488d6c8b6d26a47d5ff54724f1e6c43d18b64d6d27feba313e8189160637e2f52475a26df8e665312b237140ba0be46c8ab35f
-  languageName: node
-  linkType: hard
-
-"magic-string@npm:^0.30.19, magic-string@npm:^0.30.21, magic-string@npm:^0.30.3":
+"magic-string@npm:^0.30.21, magic-string@npm:^0.30.3":
   version: 0.30.21
   resolution: "magic-string@npm:0.30.21"
   dependencies:
@@ -8941,13 +8846,6 @@ __metadata:
   version: 0.4.1
   resolution: "muggle-string@npm:0.4.1"
   checksum: 10c0/e914b63e24cd23f97e18376ec47e4ba3aa24365e4776212b666add2e47bb158003212980d732c49abf3719568900af7861873844a6e2d3a7ca7e86952c0e99e9
-  languageName: node
-  linkType: hard
-
-"muggle-string@npm:^1.0.6":
-  version: 1.0.6
-  resolution: "muggle-string@npm:1.0.6"
-  checksum: 10c0/156b9a9010c06cd80601463c321a38348e4b24f19f4b475e886d8d72e10f77664665d6a810357da8c019fd4ec369f03676a719997239cb411bfd613161928c75
   languageName: node
   linkType: hard
 
@@ -9322,7 +9220,7 @@ __metadata:
     "@vue/compiler-dom": "npm:^3.5.46"
     "@vue/devtools-api": "npm:^8.2.1"
     "@vue/test-utils": "npm:^2.6.0"
-    better-auth: "npm:~1.7.30"
+    better-auth: "npm:~1.7.32"
     dotenv: "npm:^18.0.10"
     eslint: "npm:^10.14.0"
     eslint-plugin-security: "npm:^4.2.1"
@@ -9336,13 +9234,13 @@ __metadata:
     pinia: "npm:^4.1.1"
     pinia-plugin-persistedstate: "npm:^4.7.1"
     prisma: "npm:^7.10.1"
-    resend: "npm:^6.48.0"
+    resend: "npm:^6.51.2"
     typescript: "npm:^6.0.3"
     typescript-eslint: "npm:^8.61.0"
     vitest: "npm:^5.1.0"
-    vue: "npm:^3.5.47"
+    vue: "npm:^3.5.48"
     vue-eslint-parser: "npm:^10.4.1"
-    vue-router: "npm:^5.7.5"
+    vue-router: "npm:^5.7.7"
     vue-tsc: "npm:^3.3.14"
     vuetify-nuxt-module: "npm:^0.19.5"
     yup: "npm:^1.7.1"
@@ -10283,13 +10181,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"quansync@npm:^1.0.0":
-  version: 1.0.0
-  resolution: "quansync@npm:1.0.0"
-  checksum: 10c0/076542634399a0cc46078baab6b31acee7a88c5a435234345f645aedaa42bc6a63836e655fb39b1b21a83c98ec86a4b73ec5e2b2d6f3fdc22711eeeff9463253
-  languageName: node
-  linkType: hard
-
 "queue-microtask@npm:^1.2.2":
   version: 1.2.3
   resolution: "queue-microtask@npm:1.2.3"
@@ -10435,9 +10326,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"resend@npm:^6.48.0":
-  version: 6.48.0
-  resolution: "resend@npm:6.48.0"
+"resend@npm:^6.51.2":
+  version: 6.51.2
+  resolution: "resend@npm:6.51.2"
   dependencies:
     postal-mime: "npm:2.7.6"
     standardwebhooks: "npm:1.1.1"
@@ -10446,7 +10337,7 @@ __metadata:
   peerDependenciesMeta:
     "@react-email/render":
       optional: true
-  checksum: 10c0/6f59a3ea13fe012daca70762d714dd2c3914d5623189c7d4496d1ae127a6f35747a0b5cca6cc3ec2a6f0b3f1d60e35661210a07e68aac9b65888957e6b28bc1e
+  checksum: 10c0/37f0071ff02e08b0c7949ccb50c0ad0f7febf28df62d5c5d3840b59105e76f298bef6f31e8a9722312c30025b4ac72e94000ed7ac3a509507d3be3440ed6a965
   languageName: node
   linkType: hard
 
@@ -11797,7 +11688,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"unplugin-utils@npm:^0.3.0, unplugin-utils@npm:^0.3.1":
+"unplugin-utils@npm:^0.3.1":
   version: 0.3.1
   resolution: "unplugin-utils@npm:0.3.1"
   dependencies:
@@ -12532,26 +12423,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vue-router@npm:^5.5.3, vue-router@npm:^5.7.5":
-  version: 5.7.5
-  resolution: "vue-router@npm:5.7.5"
+"vue-router@npm:^5.5.3, vue-router@npm:^5.7.7":
+  version: 5.7.7
+  resolution: "vue-router@npm:5.7.7"
   dependencies:
-    "@vue-macros/common": "npm:^3.1.4"
     "@vue/devtools-api": "npm:^8.2.1"
-    ast-walker-scope: "npm:^0.10.0"
-    chokidar: "npm:^6.0.0"
     confbox: "npm:^0.3.2"
-    local-pkg: "npm:^2.0.0"
-    magic-string: "npm:^1.4.5"
-    mlly: "npm:^1.8.2"
-    muggle-string: "npm:^1.0.6"
     nostics: "npm:^1.4.0"
     pathe: "npm:^2.0.3"
     picomatch: "npm:^4.0.7"
-    scule: "npm:^1.3.0"
     tinyglobby: "npm:^0.2.17"
     unplugin: "npm:^3.7.0"
-    unplugin-utils: "npm:^0.3.2"
   peerDependencies:
     "@pinia/colada": ^2.0.2
     "@vue/compiler-sfc": ^3.5.34 || ^3.6.0-0 || ^4.0.0-0
@@ -12567,7 +12449,7 @@ __metadata:
       optional: true
     vite:
       optional: true
-  checksum: 10c0/70b821cd1a4d65c259884d68caa362f1e7f05e39b64aac210d2de315be5e45e5eac0b69c0046ed97fe4c6fa043deed61d45e6c66d89c45841cce3d659ea1670b
+  checksum: 10c0/75d53dfc723c9ef9276e75332a89b02371d963ec61d87e6537fe1652b5c09e83e5a5af07f3629a1bcebe623c3c4bf9862c1e3bc6a6c4998a9054976103674375
   languageName: node
   linkType: hard
 
@@ -12585,7 +12467,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vue@npm:^3.5.33, vue@npm:^3.5.46, vue@npm:^3.5.47":
+"vue@npm:^3.5.33, vue@npm:^3.5.46, vue@npm:^3.5.48":
   version: 3.5.48
   resolution: "vue@npm:3.5.48"
   dependencies:
